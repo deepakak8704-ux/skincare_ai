@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Result</title>
+</head>
+<body>
+
+{% if error %}
+    <h3 style="color:red;">{{ error }}</h3>
+{% else %}
+    <h2>Prediction Result</h2>
+
+<p><strong>Disease:</strong> {{ prediction }}</p>
+<p><strong>Confidence:</strong> {{ confidence }}%</p>
+
+{% if confidence < 60 %}
+<p style="color:red;">Low confidence. Please upload a clearer image.</p>
+{% endif %}
+
+<a href="/">Try Another Image</a>
+
+    <h3>Recommended Products:</h3>
+    <ul>
+        {% for product in products %}
+            <li>{{ product }}</li>
+        {% endfor %}
+    </ul>
+{% endif %}
+
+<hr>
+<p style="font-size:12px;">
+This AI provides preliminary analysis only.
+It is not a medical diagnosis.
+Consult a certified dermatologist.
+</p>
+
+<a href="/">Try Another Image</a>
+
+</body>
+</html>

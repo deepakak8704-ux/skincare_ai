@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Product</title>
+</head>
+<body>
+
+<h1>Add Product</h1>
+
+<form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+
+    <label>Name:</label><br>
+    <input type="text" name="name"><br><br>
+
+    <label>Category:</label><br>
+    <input type="text" name="category"><br><br>
+
+    <label>Image:</label><br>
+    <input type="file" name="image"><br><br>
+
+    <label>Amazon Link:</label><br>
+    <input type="text" name="amazon_link"><br><br>
+
+    <button type="submit">Save Product</button>
+</form>
+
+<br>
+<a href="/dashboard/">Back to Dashboard</a>
+
+</body>
+</html>

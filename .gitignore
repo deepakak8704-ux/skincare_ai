@@ -1,0 +1,20 @@
+# Virtual Environment
+venv/
+training/venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Django
+db.sqlite3
+media/
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
+predictor/model.h5
+*.h5
